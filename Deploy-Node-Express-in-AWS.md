@@ -112,9 +112,11 @@ $ exit
 ```
 Now your public key is installed, and you can use SSH keys to log in as your user.
 
-## Disable Password Authentication (Optional)
+## Disable/Enable Password Authentication
 
-https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
+As root or your new sudo user, open the SSH daemon configuration:
+```
+$ sudo nano /etc/ssh/sshd_config
 
 ## Install Nginx
 ```
