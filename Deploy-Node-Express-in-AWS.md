@@ -9,7 +9,7 @@ chmod 400 your-key.pem
 
 ## Connect to AWS via SSH
 ```
-ssh -i path-to/your-key.pem ubuntu@ec2-13-211-86-xxx.ap-southeast-2.compute.amazonaws.com
+ssh -i path-to/your-key.pem ubuntu@ec2-xxx-xxx-xxx-xxx.ap-southeast-2.compute.amazonaws.com
 ```
 
 ## Add a New Sudo User
@@ -112,11 +112,36 @@ $ exit
 ```
 Now your public key is installed, and you can use SSH keys to log in as your user.
 
-## Disable/Enable Password Authentication
+## Enable Password Authentication
 
 As root or your new sudo user, open the SSH daemon configuration:
 ```
 $ sudo nano /etc/ssh/sshd_config
+```
+Find the line that specifies PasswordAuthentication, uncomment it by deleting the preceding #, then change its value to "no". It should look like this after you have made the change:
+```
+PasswordAuthentication yes
+```
+Here are two other settings that are important for key-only authentication and are set by default. If you haven't modified this file before, you do not need to change these settings:
+```
+PubkeyAuthentication yes
+ChallengeResponseAuthentication no
+
+# What ports, IPs and protocols we listen for
+Port 62222
+```
+When you are finished making your changes, save and close the file using the method we went over earlier (CTRL-X, then Y, then ENTER).
+
+Type this to reload the SSH daemon:
+```
+$ sudo systemctl reload sshd
+```
+Password authentication is now disabled. Your server is now only accessible with SSH key authentication.
+
+## Test Log In
+```
+ssh [username]@your_server_ip -p 62222
+```
 
 ## Install Nginx
 ```
