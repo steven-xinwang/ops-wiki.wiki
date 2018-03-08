@@ -167,7 +167,7 @@ or
 $ flow start
 ```
 
-# Reference
+## Reference
 https://hackernoon.com/configure-eslint-prettier-and-flow-in-vs-code-for-react-development-c9d95db07213
 
 https://hackernoon.com/how-to-use-eslint-in-node-js-applications-cc4b2298ce55
