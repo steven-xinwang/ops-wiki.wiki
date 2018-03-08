@@ -240,3 +240,7 @@ If you do not see the proper output, make sure that your Node.js application is 
 
 Once you're sure it's working, kill the application (if you haven't already) by pressing Ctrl+C.
 
+## Install Database
+
+https://github.com/steven-xinwang/dev-wiki/wiki/Database-Postgres-&-Kenx
+
