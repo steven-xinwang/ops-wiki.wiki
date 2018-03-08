@@ -32,5 +32,9 @@ The code above will indicate to ESLint to use the rules provided by AirBnB.
 How do we get AirBnB’s rules into our project? We install them from npm, of course:
 
 ```
-npm install --save-dev eslint-config-airbnb eslint-plugin-react
+npx install-peerdeps --dev eslint-config-airbnb
 ```
+
+reference
+
+https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb#eslint-config-airbnb-1
