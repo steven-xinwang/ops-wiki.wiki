@@ -2,6 +2,8 @@
 
 ## Enable port 22 for AWS Instance
 
+Enable port 22 in security group. The default ubuntu root settings only watch port for SSH 
+
 ## Change key.pem Permissions
 ```
 chmod 400 your-key.pem
