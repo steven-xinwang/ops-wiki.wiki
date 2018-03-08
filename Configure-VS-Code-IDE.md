@@ -2,7 +2,7 @@
 
 https://code.visualstudio.com/
 
-## Install Packages
+## Install VS Code Packages
 
 * ESLint
 * Prettier - Code formatter
