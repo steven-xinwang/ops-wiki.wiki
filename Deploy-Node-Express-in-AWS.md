@@ -75,3 +75,42 @@ Assuming you generated an SSH key pair using the previous step, use the followin
 cat ~/.ssh/id_rsa.pub
 ```
 This should print your public SSH key, which should look something like the following:
+```
+id_rsa.pub contents
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDBGTO0tsVejssuaYR5R3Y/i73SppJAhme1dH7W2c47d4gOqB4izP0+fRLfvbz/tnXFz4iOP/H6eCV05hqUhF+KYRxt9Y8tVMrpDZR2l75o6+xSbUOMu6xN+uVF0T9XzKcxmzTmnV7Na5up3QM3DoSRYX/EP3utr2+zAqpJIfKPLdA74w7g56oYWI9blpnpzxkEd3edVJOivUkpZ4JoenWManvIaSdMTJXMy3MtlQhva+j9CgguyVbUkdzK9KKEuah+pFZvaugtebsU+bllPTB0nlXGIJk98Ie9ZtxuY3nCKneB+KjKiXrAvXUPCI9mWkYS/1rggpFmu3HbXBnWSUdf localuser@machine.local
+```
+Select the public key, and copy it to your clipboard.
+
+To enable the use of SSH key to authenticate as the new remote user, you must add the public key to a special file in the user's home directory.
+
+On the server, as the root user, enter the following command to temporarily switch to the new user (substitute your own user name):
+```
+$ su - [username]
+```
+Now you will be in your new user's home directory.
+
+Create a new directory called .ssh and restrict its permissions with the following commands:
+```
+# mkdir ~/.ssh
+# chmod 700 ~/.ssh
+```
+Now open a file in .ssh called authorized_keys with a text editor. We will use nano to edit the file:
+```
+$ nano ~/.ssh/authorized_keys
+```
+Now insert your public key (which should be in your clipboard) by pasting it into the editor.
+
+Hit CTRL-x to exit the file, then y to save the changes that you made, then ENTER to confirm the file name.
+
+Now restrict the permissions of the authorized_keys file with this command:
+```
+$ chmod 600 ~/.ssh/authorized_keys
+```
+Type this command once to return to the root user:
+```
+$ exit
+```
+Now your public key is installed, and you can use SSH keys to log in as your user.
+
+## Disable Password Authentication (Optional)
+
