@@ -36,5 +36,4 @@ npx install-peerdeps --dev eslint-config-airbnb
 ```
 
 reference
-
 https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb#eslint-config-airbnb-1
