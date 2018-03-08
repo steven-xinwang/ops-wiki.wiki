@@ -149,7 +149,7 @@ Open the Workspace settings.json file and configure flow to use the NPM package 
 ```
 
 Let’s create some npm scripts for Flow.
-```
+
 Open the `package.json` file and add the following scripts.
 ```
 "flow start": "flow start",
