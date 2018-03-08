@@ -74,3 +74,95 @@ npx install-peerdeps --dev eslint-config-airbnb
 
 reference
 https://github.com/airbnb/javascript/tree/master/packages/eslint-config-airbnb#eslint-config-airbnb-1
+
+## Prettier Setup
+
+We will configure Prettier to format our code based on our ESLint rules.
+
+First we need to install prettier-eslint.
+
+```
+$ npm install prettier-eslint --save-dev
+```
+
+We want VS Code to format our code using Prettier after saving a file.
+
+Press CMD + , if you’re on a Mac to open your VS Code Workspace Settings then add the following:
+
+```
+// Format a file on save. A formatter must be available, the file must not be auto-saved, and editor must not be shutting down.
+"editor.formatOnSave": true,
+// Enable/disable default JavaScript formatter (For Prettier)
+"javascript.format.enable": false,
+// Use 'prettier-eslint' instead of 'prettier'. Other settings will only be fallbacks in case they could not be inferred from eslint rules.
+"prettier.eslintIntegration": true
+```
+
+## Flow Setup
+
+Flow is a static type checker for JavaScript and is included in your project if you use the React Native CLI or create-react-app build configurations.
+
+From your terminal install Flow using Homebrew.
+```
+$ brew install flow
+```
+
+Installing Flow Per Project
+```
+npm install --save-dev flow-bin
+```
+
+Setup Flow
+```
+$ flow init
+$ flow check
+```
+
+Open the .babelrc file and add Flow as a preset then add the config “retainLines”: true
+
+Your `.babelrc` file should look like this:
+
+```
+{
+  "presets": [
+    "react-native",
+    "flow"
+  ],
+  "retainLines": true
+}
+```
+
+Now we want to tell our editor to use Flow from the projects node_modules directory. We also want to disable JavaScript validation for this project only to fix a known issue.
+
+Open the Workspace settings.json file and configure flow to use the NPM package in node_modules.
+```
+// Format a file on save. A formatter must be available, the file must not be auto-saved, and editor must not be shutting down.
+"editor.formatOnSave": true
+// Support using flow through your node_modules folder, WARNING: Checking this box is a security risk. When you open a project we will immediately run code contained within it.
+"flow.useNPMPackagedFlow": true,
+// Enable/disable JavaScript validation. (For Flow)
+"javascript.validate.enable": false
+// Enable/disable default JavaScript formatter (For Prettier)
+"javascript.format.enable": false,
+// Use 'prettier-eslint' instead of 'prettier'. Other settings will only be fallbacks in case they could not be inferred from eslint rules.
+"prettier.eslintIntegration": true
+```
+
+Let’s create some npm scripts for Flow.
+```
+Open the `package.json` file and add the following scripts.
+```
+"flow start": "flow start",
+"flow stop": "flow stop",
+"flow status": "flow status",
+"flow coverage": "flow coverage"
+```
+
+run the following terminal command.
+```
+$ npm run flow start
+```
+or
+```
+$ flow start
+```
