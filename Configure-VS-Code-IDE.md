@@ -29,7 +29,6 @@ Adding Rules
 ```
 
 The code above will indicate to ESLint to use the rules provided by AirBnB.
-
 How do we get AirBnB’s rules into our project? We install them from npm, of course:
 
 ```
