@@ -19,19 +19,49 @@ $ eslint --init
 ```
 ![eslint init](https://cdn-images-1.medium.com/max/1600/0*RMPR1vjmB6jsHtHw.png)
 
-Adding Rules
+Adding Default Rules
 ```
 //.eslintrc default rules
 {
-  "extends": "eslint:recommended",
-  "parser": "babel-eslint"
+    "parser": "babel-eslint",
+    "extends": "eslint:recommended",
+    "env": {
+        "browser": true,
+        "node": true,
+        "es6": true,
+        "mocha": true
+    },
+    "parserOptions": {
+        "sourceType": "module"
+    },
+    "rules": {
+        "indent": [
+            "error",
+            "tab"
+        ],
+        "linebreak-style": [
+            "error",
+            "unix"
+        ],
+        "quotes": [
+            "error",
+            "single"
+        ],
+        "semi": [
+            "error",
+            "never"
+        ],
+        "strict": 0,
+        "no-unused-vars": "warn"
+    }
 }
 ```
+
+Change to Airbnb rules
 ```
 // .eslintrc airbnb rules
 {
-  "extends": "airbnb",
-  "parser": "babel-eslint"
+  "extends": "airbnb"
 }
 ```
 
