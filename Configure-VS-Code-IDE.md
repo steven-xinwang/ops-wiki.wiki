@@ -1,5 +1,7 @@
 ## Install VS Code
 
+https://code.visualstudio.com/
+
 ## Install Packages
 
 * ESLint
