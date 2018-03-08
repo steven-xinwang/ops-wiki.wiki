@@ -114,3 +114,10 @@ Now your public key is installed, and you can use SSH keys to log in as your use
 
 ## Disable Password Authentication (Optional)
 
+https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04
+
+## Install Nginx
+```
+sudo apt-get update
+sudo apt-get install nginx
+```
