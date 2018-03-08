@@ -1,5 +1,7 @@
 ## Start AWS Instance
 
+Start a new AWS ec2 instance and save the pem file locally
+
 ## Enable port 22 for AWS Instance
 
 Enable port 22 in security group. The default ubuntu root settings only watch port for SSH 
@@ -164,3 +166,77 @@ Output
            ├─12857 nginx: master process /usr/sbin/nginx -g daemon on; master_process on
            └─12858 nginx: worker process
 ```
+
+## Install Node.js
+
+We will install the latest LTS release of Node.js, using the NodeSource package archives.
+
+First, you need to install the NodeSource PPA in order to get access to its contents. Make sure you're in your home directory, and use curl to retrieve the installation script for the Node.js 6.x archives:
+```
+$ cd ~
+$ curl -sL https://deb.nodesource.com/setup_6.x -o nodesource_setup.sh
+```
+You can inspect the contents of this script with nano (or your preferred text editor):
+```
+$ nano nodesource_setup.sh
+```
+And run the script under sudo:
+```
+$ sudo bash nodesource_setup.sh
+```
+The PPA will be added to your configuration and your local package cache will be updated automatically. After running the setup script from nodesource, you can install the Node.js package in the same way that you did above:
+```
+sudo apt-get install nodejs
+```
+The nodejs package contains the nodejs binary as well as npm, so you don't need to install npm separately. However, in order for some npm packages to work (such as those that require compiling code from source), you will need to install the build-essential package:
+```
+$ sudo apt-get install build-essential
+```
+The Node.js runtime is now installed, and ready to run an application! Let's write a Node.js application.
+
+## Create Sample Node.js Application
+```
+cd ~
+nano hello.js
+```
+Insert the following code into the file. If you want to, you may replace the highlighted port, 8080, in both locations (be sure to use a non-admin port, i.e. 1024 or greater):
+```
+#!/usr/bin/env nodejs
+var http = require('http');
+http.createServer(function (req, res) {
+  res.writeHead(200, {'Content-Type': 'text/plain'});
+  res.end('Hello World\n');
+}).listen(8080, 'localhost');
+console.log('Server running at http://localhost:8080/');
+```
+Now save and exit.
+
+This Node.js application simply listens on the specified address (localhost) and port (8080), and returns "Hello World" with a 200 HTTP success code. Since we're listening on localhost, remote clients won't be able to connect to our application.
+
+## Test Application
+
+In order to test your application, mark hello.js executable:
+```
+$ chmod +x ./hello.js
+```
+And run it like so:
+```
+$ ./hello.js
+```
+```
+Output
+Server running at http://localhost:8080/
+```
+In order to test the application, open another terminal session on your server, and connect to localhost with curl:
+```
+$ curl http://localhost:8080
+```
+If you see the following output, the application is working properly and listening on the proper address and port:
+```
+Output
+Hello World
+```
+If you do not see the proper output, make sure that your Node.js application is running, and configured to listen on the proper address and port.
+
+Once you're sure it's working, kill the application (if you haven't already) by pressing Ctrl+C.
+
