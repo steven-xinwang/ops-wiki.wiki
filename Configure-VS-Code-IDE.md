@@ -21,7 +21,13 @@ $ eslint --init
 
 Adding Rules
 ```
-// .eslintrc
+//.eslintrc default rules
+{
+  "extends": "eslint:recommended",
+  "parser": "babel-eslint"
+}
+```
+// .eslintrc airbnb rules
 {
   "extends": "airbnb",
   "parser": "babel-eslint"
