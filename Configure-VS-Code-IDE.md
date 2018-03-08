@@ -5,9 +5,7 @@
 * ESLint
 ```
 $ npm install eslint --save-dev
-
 $ npm install babel-eslint --save-dev
-
 $ npm install eslint -g
 ```
 
