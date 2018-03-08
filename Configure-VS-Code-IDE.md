@@ -5,17 +5,20 @@ https://code.visualstudio.com/
 ## Install Packages
 
 * ESLint
+* Prettier - Code formatter
+* Flow Language Support
+* Babel ES6/ES7
+
+## ESLint Setup
+
+Install Packages
 ```
 $ npm install eslint --save-dev
 $ npm install babel-eslint --save-dev
 $ npm install eslint -g
 ```
 
-* Prettier JavaScript Formatter
-* Flow Language Support
-* Babel ES6/ES7
-
-## ESLint Setup
+Start Configuration
 ```
 $ eslint --init
 ```
