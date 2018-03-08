@@ -27,6 +27,7 @@ Adding Rules
   "parser": "babel-eslint"
 }
 ```
+```
 // .eslintrc airbnb rules
 {
   "extends": "airbnb",
