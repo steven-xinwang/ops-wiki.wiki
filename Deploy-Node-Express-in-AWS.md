@@ -244,3 +244,24 @@ Once you're sure it's working, kill the application (if you haven't already) by 
 
 https://github.com/steven-xinwang/dev-wiki/wiki/Database-Postgres-&-Kenx
 
+## Upload Node/Express Folder to Server and Config
+
+Upload the folder and change to 755
+```
+$ sudo chmod -Rf 755 [your folder]
+```
+
+babel-node error fix
+```
+$ sudo npm install babel-node -g
+```
+
+only one babel-polyfill error, remove
+```
+import 'babel-polyfill'
+```
+
+Test the express app running on the server
+```
+$ babel-node ./server.js
+```
