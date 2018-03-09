@@ -340,6 +340,11 @@ pm2 delete index
 pm2 start tutorial/index.js --name “Tutorial”
 ```
 
+Running PM2 using babel
+```
+pm2 start --interpreter babel-node server.js
+```
+
 ## Testing 
 
 Test your server and you should have your Node/Express App running.
@@ -349,3 +354,5 @@ Test your server and you should have your Node/Express App running.
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-16-04
 
 https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-2-5fbdea95f8a1
+
+http://pm2.keymetrics.io/docs/tutorials/using-transpilers-with-pm2
