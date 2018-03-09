@@ -349,6 +349,12 @@ pm2 start --interpreter babel-node server.js
 
 Test your server and you should have your Node/Express App running.
 
+## Set Timezone
+```
+$ sudo dpkg-reconfigure tzdata
+```
+Once open, just follow the screens to change the time zone.
+
 ## Refenrences
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-16-04
