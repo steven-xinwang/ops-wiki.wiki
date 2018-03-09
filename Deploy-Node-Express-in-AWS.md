@@ -337,7 +337,7 @@ pm2 stop index
 pm2 delete index
 # Start it again, but give it a
 # catchy name
-pm2 start tutorial/index.js --name “Tutorial”
+pm2 start --interpreter babel-node tutorial/index.js --name “Tutorial”
 ```
 
 Running PM2 using babel
