@@ -265,3 +265,10 @@ Test the express app running on the server
 ```
 $ babel-node ./server.js
 ```
+
+## Install PM2
+```
+$ sudo npm install -g pm2
+```
+
+## Manage Application with PM2
