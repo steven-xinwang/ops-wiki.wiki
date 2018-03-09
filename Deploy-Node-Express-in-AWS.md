@@ -167,6 +167,39 @@ Output
            └─12858 nginx: worker process
 ```
 
+## Set Up Nginx as a Reverse Proxy Server
+
+Now that your application is running, and listening on localhost, you need to set up a way for your users to access it. We will set up the Nginx web server as a reverse proxy for this purpose.
+
+In the prerequisite tutorial, we set up our Nginx configuration in the `/etc/nginx/sites-available/default` file. Open the file for editing:
+```
+. . .
+    location / {
+        proxy_pass http://localhost:8080;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
+```
+This configures the server to respond to requests at its root. Assuming our server is available at example.com, accessing https://example.com/ via a web browser would send the request to hello.js, listening on port `8080` at localhost.
+
+Once you are done adding the location blocks for your applications, save and exit.
+
+Make sure you didn't introduce any syntax errors by typing:
+```
+sudo nginx -t
+```
+
+Next, restart Nginx:
+```
+sudo service nginx restart
+```
+
+Assuming that your Node.js application is running, and your application and Nginx configurations are correct, you should now be able to access your application via the Nginx reverse proxy. Try it out by accessing your server's URL (its public IP address or domain name).
+
 ## Install Node.js
 
 We will install the latest LTS release of Node.js, using the NodeSource package archives.
