@@ -305,3 +305,47 @@ $ sudo npm install -g pm2
 ```
 
 ## Manage Application with PM2
+
+Kill all existing node processes
+```
+killall -9 node
+```
+
+To make sure that your PM2 restarts when your server restarts
+```
+pm2 startup
+```
+To start your server, simply use pm2 to execute index.js.
+```
+pm2 start ./index.js
+```
+Finally, save the current running processes so they are run when PM2 restarts.
+```
+pm2 save
+```
+To list all processes use
+```
+pm2 ls
+```
+Your process will have a pretty generic name, something like index, which would be hard to differentiate if you had a few other microservices running on the server too. Let’s stop the process, remove it and start it back up with a nicer name.
+
+```
+# Use the number listed in pm2 ls
+# to stop the daemon
+pm2 stop index
+# Remove it from the list
+pm2 delete index
+# Start it again, but give it a
+# catchy name
+pm2 start tutorial/index.js --name “Tutorial”
+```
+
+## Testing 
+
+Test your server and you should have your Node/Express App running.
+
+## Refenrences
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-16-04
+
+https://hackernoon.com/tutorial-creating-and-managing-a-node-js-server-on-aws-part-2-5fbdea95f8a1
