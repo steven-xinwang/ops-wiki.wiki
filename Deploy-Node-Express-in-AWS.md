@@ -355,6 +355,22 @@ $ sudo dpkg-reconfigure tzdata
 ```
 Once open, just follow the screens to change the time zone.
 
+## Debug
+
+**502 gateway error**
+
+Check ` proxy_pass http://localhost:8080; `
+
+**babel-polyfill error**
+
+Remove `import 'babel-polyfill'` in server.js
+
+**auth error**
+
+{"name":"error","length":95,"severity":"FATAL","code":"28P01","file":"auth.c","line":"288","routine":"auth_failed"}
+
+Check postgres database connection in knexfile.js
+
 ## Refenrences
 
 https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-16-04
