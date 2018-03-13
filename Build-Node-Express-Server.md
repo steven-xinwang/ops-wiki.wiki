@@ -179,7 +179,9 @@ Now run again
 ## Host React Frontend Static
 
 - Build React file into `build` folder
-
+```
+yarn build
+``
 - Add the code below to server.js
 ```javascript
 app.use('/', express.static('client/build'))
