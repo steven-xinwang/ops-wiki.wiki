@@ -176,6 +176,15 @@ env:
 ```
 Now run again
 
+## Host React Frontend Static
+
+- Build React file into `build` folder
+
+- Add the code below to server.js
+```javascript
+app.use('/', express.static('client/build'))
+```
+
 ## Reference
 
 https://javierfernandes.gitbooks.io/rest-api-babel-express/content/nodeapp.html
