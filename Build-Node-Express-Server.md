@@ -181,7 +181,7 @@ Now run again
 - Build React file into `build` folder
 ```
 yarn build
-``
+```
 - Add the code below to server.js
 ```javascript
 app.use('/', express.static('client/build'))
