@@ -188,3 +188,5 @@ app.use('/', express.static('client/build'))
 ## Reference
 
 https://javierfernandes.gitbooks.io/rest-api-babel-express/content/nodeapp.html
+
+https://expressjs.com/en/starter/static-files.html
