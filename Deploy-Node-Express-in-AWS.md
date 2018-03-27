@@ -342,7 +342,8 @@ pm2 start --interpreter babel-node tutorial/index.js --name “Tutorial”
 
 Running PM2 using babel
 ```
-pm2 start --interpreter babel-node server.js
+pm2 start --interpreter babel-node ./server.js --name "Name"
+pm2 save
 ```
 
 ## Testing 
