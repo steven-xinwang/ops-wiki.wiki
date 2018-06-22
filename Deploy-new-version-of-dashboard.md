@@ -1,6 +1,8 @@
-## Update Database
+## Login SSH of the server
 
-Login SSH of the server
+ssh user@host -p port
+
+## Update Database
 
 ```
 sudo service postgresql start
