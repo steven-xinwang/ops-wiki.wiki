@@ -1,0 +1,53 @@
+## Update Database
+
+Login SSH of the server
+
+```
+sudo service postgresql start
+postgres=# drop database <dbname>
+postgres=# create database <dbname>
+```
+
+Knex migration
+```
+knex migrate:latest --env development
+```
+
+Copy table data
+```
+postgres=# \c [database]
+postgres=# \copy [table name] from './xxx.csv' delimiter ',' csv header
+```
+
+## Update site files
+
+upload the zip file to the server via FTP
+unzip and change folder mode
+
+```
+unzip xxx.zip
+sudo chmod -Rf 755 app
+```
+
+## Change file to deploy
+
+- knexfile.js
+- comment the code below for server.js
+```
+//import "babel-polyfill";
+```
+- change .env or env.js
+
+## PM2 proxy
+
+```
+pm2 stop old
+pm2 delete old
+pm2 start --interpreter babel-node ./server.js --name "new"
+pm2 save
+```
+
+## Testing
+
+
+
