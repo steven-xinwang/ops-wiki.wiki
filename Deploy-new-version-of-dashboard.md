@@ -1,6 +1,7 @@
 ## Login SSH of the server
-
+```
 ssh user@host -p port
+```
 
 ## Update Database
 
