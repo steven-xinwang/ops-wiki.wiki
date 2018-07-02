@@ -16,6 +16,11 @@ Knex migration
 knex migrate:latest --env development
 ```
 
+Clean Table Data
+```
+[database]=# truncate [table name];
+```
+
 Copy table data
 ```
 postgres=# \c [database]
