@@ -3,6 +3,14 @@
 ssh user@host -p port
 ```
 
+## Connect to AWS RDS
+```
+psql --host=XXX.XXX.ap-southeast-2.rds.amazonaws.com --port=5432 --username=XXX --password --dbname=XXX
+```
+
+## Postico
+Visually manage the database
+
 ## Update Database
 
 ```
