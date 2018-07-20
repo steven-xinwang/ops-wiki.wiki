@@ -47,7 +47,7 @@ sudo chmod -Rf 755 app
 
 ## Change file to deploy
 
-- knexfile.js
+- knexfile.js (ignore this as RDS)
 - comment the code below for server.js
 ```
 //import "babel-polyfill";
