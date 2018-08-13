@@ -59,7 +59,7 @@ sudo chmod -Rf 755 app
 ```
 pm2 stop old
 pm2 delete old
-pm2 start --interpreter babel-node ./server.js --name "new"
+pm2 start --interpreter babel-node ./server.js --name "dashboard"
 pm2 save
 ```
 
