@@ -225,6 +225,12 @@ The nodejs package contains the nodejs binary as well as npm, so you don't need 
 ```
 $ sudo apt-get install build-essential
 ```
+
+insatll babal-node globally
+```
+npm install -g babel-cli
+```
+
 The Node.js runtime is now installed, and ready to run an application! Let's write a Node.js application.
 
 ## Create Sample Node.js Application
