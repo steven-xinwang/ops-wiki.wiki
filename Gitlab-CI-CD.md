@@ -1,5 +1,9 @@
 ## add ssh
-
+```
+ssh-keygen -t rsa
+cat ~/.ssh/id_rsa.pub
+```
+Add the public key to Gitlab profile -> settings -> Access Keys
 
 ## git command
 ```
