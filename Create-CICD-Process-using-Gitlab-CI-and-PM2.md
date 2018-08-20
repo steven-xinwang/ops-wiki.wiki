@@ -276,3 +276,11 @@ echo -e "Host *\n\tStrictHostKeyChecking no\n\n" >> ~/.ssh/config
 app -> source -> server -> server.js
 
 All Done!
+
+## Reference
+https://medium.com/@mattchewone/pm2-deployment-via-gitlab-ci-2f2c01e86c6c
+https://gist.github.com/pjhl/4b8f813d9e9860ca8497f8042da4d86a
+http://pm2.keymetrics.io/docs/usage/deployment/
+https://github.com/Unitech/pm2/issues/3480
+https://github.com/Unitech/pm2/issues/3192
+https://github.com/Unitech/pm2/issues/1602
