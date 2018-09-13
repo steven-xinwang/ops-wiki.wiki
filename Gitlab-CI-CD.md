@@ -18,3 +18,19 @@ git pull
 git commit -am "comment"
 git push origin master
 ```
+
+## deploy new version to gitlab branch
+```
+git checkout development
+git pull origin development
+``
+
+Copy the new code folders
+```
+git add .
+git commit -m "XXX"
+git push origin development
+```
+
+In Gitlab, request merge to master
+Merge to master which will fire the CD process.
