@@ -23,7 +23,7 @@ git push origin master
 ```
 git checkout development
 git pull origin development
-``
+```
 
 Copy the new code folders
 ```
