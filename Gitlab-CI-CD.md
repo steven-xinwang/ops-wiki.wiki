@@ -5,6 +5,9 @@ cat ~/.ssh/id_rsa.pub
 ```
 Add the public key to Gitlab profile -> settings -> Access Keys
 
+## test SSH
+ssh -i /path/to/key ubuntu@server.com
+
 ## git command
 ```
 git config --global user.name "XXX"
