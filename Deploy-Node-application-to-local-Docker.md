@@ -1,7 +1,3 @@
-https://medium.freecodecamp.org/how-to-deploy-a-node-js-application-to-amazon-web-services-using-docker-81c2a2d7225b
-
-# Docker
-
 ## Install Docker
 https://hub.docker.com/editions/community/docker-ce-desktop-mac
 
@@ -131,3 +127,7 @@ Connection: keep-alive
 Hello world
 ```
 
+## References
+https://medium.freecodecamp.org/how-to-deploy-a-node-js-application-to-amazon-web-services-using-docker-81c2a2d7225b
+
+https://nodejs.org/en/docs/guides/nodejs-docker-webapp/
