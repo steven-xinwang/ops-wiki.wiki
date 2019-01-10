@@ -107,6 +107,8 @@ Visit the public DNS to view our app!
 ## CD using Bitbucket Pipeline to Amazon ECS
 https://medium.com/thomas-strohmeier/how-to-setup-a-continuous-deployment-to-amazon-ecs-with-bitbucket-pipeline-f1931a078f67
 
+https://confluence.atlassian.com/bitbucket/deploy-to-amazon-ecs-892623902.html
+
 ## References
 https://medium.freecodecamp.org/how-to-deploy-a-node-js-application-to-amazon-web-services-using-docker-81c2a2d7225b
 
