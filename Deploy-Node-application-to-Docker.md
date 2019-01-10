@@ -138,6 +138,12 @@ Finally, you can stop the container from running by:
 docker stop {image-id}
 ```
 
+## Save and Load Docker image
+```
+docker save 'dockerizeit/agent' > dk.agent.latest.tar
+docker load dk.agent.latest.tar
+```
+
 ## References
 https://medium.freecodecamp.org/how-to-deploy-a-node-js-application-to-amazon-web-services-using-docker-81c2a2d7225b
 
