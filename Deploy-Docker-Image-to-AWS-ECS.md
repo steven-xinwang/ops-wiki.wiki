@@ -15,6 +15,20 @@ pip --version
 pip install awscli
 ```
 
+## Add awscli in the bash environment
+```
+$ nano ~/.bash_profile
+```
+Add the code below to the end of the file ~/.bash_profile
+```
+PATH="~/Library/Python/2.7/bin/:${PATH}"
+export PATH
+```
+Enable the file
+```
+source ~/.bash_profile
+```
+
 ## Create Registry (ECR) and upload the app image to it
 
 
