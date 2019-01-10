@@ -1,18 +1,18 @@
 ## Install Python and pip
 ```
-brew reinstall python
-python --version
+$ brew reinstall python
+$ python --version
 ```
 
 ```
-curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-python get-pip.py
-pip --version
+$ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+$ python get-pip.py
+$ pip --version
 ```
 
 ## Install AWS Command Line
 ```
-pip install awscli
+$ pip install awscli
 ```
 
 ## Add awscli in the bash environment
@@ -26,7 +26,12 @@ export PATH
 ```
 Enable the file
 ```
-source ~/.bash_profile
+$ source ~/.bash_profile
+```
+
+Validate the aws command
+```
+aws --version
 ```
 
 ## Create Registry (ECR) and upload the app image to it
