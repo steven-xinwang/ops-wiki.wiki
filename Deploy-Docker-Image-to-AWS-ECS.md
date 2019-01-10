@@ -104,6 +104,8 @@ Go to Cluster (through a link from the service we just created) > EC2 instances 
 
 Visit the public DNS to view our app!
 
+## CD using Bitbucket Pipeline to Amazon ECS
+https://medium.com/thomas-strohmeier/how-to-setup-a-continuous-deployment-to-amazon-ecs-with-bitbucket-pipeline-f1931a078f67
 
 ## References
 https://medium.freecodecamp.org/how-to-deploy-a-node-js-application-to-amazon-web-services-using-docker-81c2a2d7225b
