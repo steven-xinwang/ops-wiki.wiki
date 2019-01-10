@@ -127,6 +127,17 @@ Connection: keep-alive
 Hello world
 ```
 
+## Stop Docker Image
+At any moment, you can check running Docker containers by typing:
+```
+docker container ls
+```
+
+Finally, you can stop the container from running by:
+```
+docker stop {image-id}
+```
+
 ## References
 https://medium.freecodecamp.org/how-to-deploy-a-node-js-application-to-amazon-web-services-using-docker-81c2a2d7225b
 
