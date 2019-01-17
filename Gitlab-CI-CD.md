@@ -14,6 +14,9 @@ git config --global user.name "XXX"
 git config --global user.email "xxx@xxx.com"
 git config --global --list
 
+## git remote
+git remote -v
+git remote rm origin
 git remote add origin git@github.com:xxx/xxx.git
 
 git clone git@github.com:xxx/xxx.git
